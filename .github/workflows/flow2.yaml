@@ -31,4 +31,4 @@ jobs:
       - name: Build code
         run: npm run build
       - name: Deploy code
-        run: echo "Deploying3.."
+        run: echo "Deploying9."

@@ -20,4 +20,4 @@ jobs:
         run: npm run build
 
       - name: Deploy code
-        run: echo "Deploying code2
+        run: echo "Deploying code7"
